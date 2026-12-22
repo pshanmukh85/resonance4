@@ -26,7 +26,7 @@ jobs:
           flutter create --org com.resonance --project-name resonance_music --platforms android .
           rm -rf android/app/src/main/kotlin/com/resonance/resonance_music test/widget_test.dart
       - run: flutter pub get
-        - name: Update Gradle version
+      - name: Update Gradle version
         run: |
           if [ -f android/gradle/wrapper/gradle-wrapper.properties ]; then
             sed -i 's/gradle-8.3/gradle-8.7/g' android/gradle/wrapper/gradle-wrapper.properties
