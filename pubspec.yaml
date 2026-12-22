@@ -1,0 +1,43 @@
+name: resonance_music
+description: Free Spotify-style music streaming Android app with YouTube/Piped audio, local files, synced lyrics, and offline downloads.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Audio engine & Android background/lock-screen playback
+  just_audio: ^0.9.40
+  audio_service: ^0.18.15
+  audio_session: ^0.1.21
+
+  # Streaming source (YouTube audio-only + Piped API fallback)
+  youtube_explode_dart: ^2.3.5
+  http: ^1.2.2
+
+  # Local database (playlists, liked songs, history, cache)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.4
+
+  # Local audio scanning (MP3, FLAC, M4A) & permissions
+  file_picker: ^8.1.2
+  permission_handler: ^11.3.1
+
+  # State management & UI helpers
+  provider: ^6.1.2
+  cached_network_image: ^3.4.1
+  palette_generator: ^0.3.3+4
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
